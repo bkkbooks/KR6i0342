@@ -8,17 +8,17 @@ body:
   hash: sha256:466c7a20ea2f5a1cd8fbb7430e0c3fffc5c4823525a3ee3ddbeb4a73028186eb
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 楞伽經纂卷第四下　　　　阿, id: KR6i0342_C_4b-juan-start, juan_n: 4b, jhead: 楞伽經纂卷第四下　　　　阿}
-  - {type: 其他, offset: 0, content: 滅識即藏分第六十五, id: KR6i0342_C_4b-mulu-1, level: '2'}
-  - {type: 其他, offset: 1211, content: 五法三自性二無我分別相分第六十六, id: KR6i0342_C_4b-mulu-2, level: '2'}
-  - {type: 其他, offset: 2602, content: 優曇恒沙譬喻分第六十七, id: KR6i0342_C_4b-mulu-3, level: '2'}
-  - {type: 其他, offset: 3960, content: 剎那壞相差別分第六十八, id: KR6i0342_C_4b-mulu-4, level: '2'}
-  - {type: 其他, offset: 4800, content: 三種波羅蜜差別分第六十九, id: KR6i0342_C_4b-mulu-5, level: '2'}
-  - {type: 其他, offset: 5613, content: 如來說法離諸過差別分第七十, id: KR6i0342_C_4b-mulu-6, level: '2'}
-  - {type: 其他, offset: 6683, content: 戒飲食分第七十一, id: KR6i0342_C_4b-mulu-7, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 滅識即藏分第六十五, id: KR6i0342_C_4b-mulu-1, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1211, content: 五法三自性二無我分別相分第六十六, id: KR6i0342_C_4b-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2602, content: 優曇恒沙譬喻分第六十七, id: KR6i0342_C_4b-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3960, content: 剎那壞相差別分第六十八, id: KR6i0342_C_4b-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4800, content: 三種波羅蜜差別分第六十九, id: KR6i0342_C_4b-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5613, content: 如來說法離諸過差別分第七十, id: KR6i0342_C_4b-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6683, content: 戒飲食分第七十一, id: KR6i0342_C_4b-mulu-7, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 7915, content: 楞伽經纂卷第四下, id: KR6i0342_C_4b-juan-end, juan_n: 4b, jhead: 楞伽經纂卷第四下}
-  - {type: 其他, offset: 7915, content: 後序, id: KR6i0342_C_4b-mulu-8, level: '1'}
-  - {type: 其他, offset: 7915, content: 楊彥國序, id: KR6i0342_C_4b-mulu-9, level: '2'}
-  - {type: 其他, offset: 8557, content: 沈調序, id: KR6i0342_C_4b-mulu-10, level: '2'}
+  - {type: 'cbeta:mulu', offset: 7915, content: 後序, id: KR6i0342_C_4b-mulu-8, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7915, content: 楊彥國序, id: KR6i0342_C_4b-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8557, content: 沈調序, id: KR6i0342_C_4b-mulu-10, level: '2', mulu_type: 其他}
 metadata:
   title: 楞伽經纂
   edition:
@@ -27,4 +27,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/C/C097/C097n1821.xml
     old_id: C097n1821
-hash: sha256:cbe0ac52ae3bcb9957c0c57485962c79773d6966ef0e1a7ca5a33585780b69b2
+hash: sha256:215fcbcbcbee4c5a7c2d33a5e72c17293a0716e52d3fe51107d830fc396da767

@@ -8,26 +8,26 @@ body:
   hash: sha256:5f6d176ebd9c5a4180700ee5260f4730fab8be0c8f797119d6db4c2fcf9a7788
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 楞伽經纂卷第一上　　　　阿, id: KR6i0342_C_001-juan-start, juan_n: '001', jhead: 楞伽經纂卷第一上　　　　阿}
-  - {type: 其他, offset: 0, content: 一切佛語心品第一, id: KR6i0342_C_001-mulu-1, level: '1'}
-  - {type: 其他, offset: 2938, content: 指明真相分第一, id: KR6i0342_C_001-mulu-2, level: '2'}
-  - {type: 其他, offset: 4227, content: 了妄明真分第二, id: KR6i0342_C_001-mulu-3, level: '2'}
-  - {type: 其他, offset: 5856, content: 澄識明心分第三, id: KR6i0342_C_001-mulu-4, level: '2'}
-  - {type: 其他, offset: 7423, content: 超乘證幻分第四, id: KR6i0342_C_001-mulu-5, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 一切佛語心品第一, id: KR6i0342_C_001-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2938, content: 指明真相分第一, id: KR6i0342_C_001-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4227, content: 了妄明真分第二, id: KR6i0342_C_001-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5856, content: 澄識明心分第三, id: KR6i0342_C_001-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7423, content: 超乘證幻分第四, id: KR6i0342_C_001-mulu-5, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 7716, content: 楞伽經纂卷第一下　　　　阿, id: KR6i0342_C_001-juan-end, juan_n: '001', jhead: 楞伽經纂卷第一下　　　　阿}
-  - {type: 其他, offset: 7716, content: 有無俱遣分第五, id: KR6i0342_C_001-mulu-6, level: '2'}
-  - {type: 其他, offset: 9047, content: 漸淨即頓分第六, id: KR6i0342_C_001-mulu-7, level: '2'}
-  - {type: 其他, offset: 10123, content: 離二種聲聞分第七, id: KR6i0342_C_001-mulu-8, level: '2'}
-  - {type: 其他, offset: 10653, content: 常不思議差別分第八, id: KR6i0342_C_001-mulu-9, level: '2'}
-  - {type: 其他, offset: 11329, content: 生死涅槃差別分第九, id: KR6i0342_C_001-mulu-10, level: '2'}
-  - {type: 其他, offset: 11537, content: 一切法不生差別分第十, id: KR6i0342_C_001-mulu-11, level: '2'}
-  - {type: 其他, offset: 11825, content: 五無間種性差別分第十一, id: KR6i0342_C_001-mulu-12, level: '2'}
-  - {type: 其他, offset: 12722, content: 一闡提差別分第十二, id: KR6i0342_C_001-mulu-13, level: '2'}
-  - {type: 其他, offset: 13161, content: 三自性差別分第十三, id: KR6i0342_C_001-mulu-14, level: '2'}
-  - {type: 其他, offset: 13552, content: 觀二無我分第十四, id: KR6i0342_C_001-mulu-15, level: '2'}
-  - {type: 其他, offset: 14488, content: 離建立誹謗分第十五, id: KR6i0342_C_001-mulu-16, level: '2'}
-  - {type: 其他, offset: 15123, content: 隨類普現分第十六, id: KR6i0342_C_001-mulu-17, level: '2'}
-  - {type: 其他, offset: 15462, content: 空離自性分第十七, id: KR6i0342_C_001-mulu-18, level: '2'}
-  - {type: 其他, offset: 16757, content: 離言即義分第十八, id: KR6i0342_C_001-mulu-19, level: '2'}
+  - {type: 'cbeta:mulu', offset: 7716, content: 有無俱遣分第五, id: KR6i0342_C_001-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9047, content: 漸淨即頓分第六, id: KR6i0342_C_001-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10123, content: 離二種聲聞分第七, id: KR6i0342_C_001-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10653, content: 常不思議差別分第八, id: KR6i0342_C_001-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11329, content: 生死涅槃差別分第九, id: KR6i0342_C_001-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11537, content: 一切法不生差別分第十, id: KR6i0342_C_001-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11825, content: 五無間種性差別分第十一, id: KR6i0342_C_001-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12722, content: 一闡提差別分第十二, id: KR6i0342_C_001-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13161, content: 三自性差別分第十三, id: KR6i0342_C_001-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13552, content: 觀二無我分第十四, id: KR6i0342_C_001-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 14488, content: 離建立誹謗分第十五, id: KR6i0342_C_001-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15123, content: 隨類普現分第十六, id: KR6i0342_C_001-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15462, content: 空離自性分第十七, id: KR6i0342_C_001-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 16757, content: 離言即義分第十八, id: KR6i0342_C_001-mulu-19, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 16917, content: 楞伽經纂卷第一下　　　　阿, id: KR6i0342_C_001-juan-end, juan_n: '001', jhead: 楞伽經纂卷第一下　　　　阿}
 metadata:
   title: 楞伽經纂
@@ -37,4 +37,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/C/C097/C097n1821.xml
     old_id: C097n1821
-hash: sha256:517571428fca8a1f51dd8bb29b4d82a37e538714a2d932fb39058a22655cc926
+hash: sha256:360c8e78e6b19b2fe594fcaebbfd9bc6d7787b9c3635827426f1b47279a70117

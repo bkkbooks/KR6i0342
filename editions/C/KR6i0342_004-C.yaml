@@ -8,16 +8,16 @@ body:
   hash: sha256:7423bd2f3aa3f0e5ee4c18912068287048d94f6415ab4fc83f82cfd537dde845
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 楞伽經纂卷第二下　　　　阿, id: KR6i0342_C_2b-juan-start, juan_n: 2b, jhead: 楞伽經纂卷第二下　　　　阿}
-  - {type: 其他, offset: 0, content: 如幻差別分第三十, id: KR6i0342_C_2b-mulu-1, level: '2'}
-  - {type: 其他, offset: 880, content: 離名句形身分第三十一, id: KR6i0342_C_2b-mulu-2, level: '2'}
-  - {type: 其他, offset: 1197, content: 離相止惑分第三十二, id: KR6i0342_C_2b-mulu-3, level: '2'}
-  - {type: 其他, offset: 1940, content: 離四果差別分第三十三, id: KR6i0342_C_2b-mulu-4, level: '2'}
-  - {type: 其他, offset: 3441, content: 二種覺分第三十四, id: KR6i0342_C_2b-mulu-5, level: '2'}
-  - {type: 其他, offset: 3912, content: 離四大造色分第三十五, id: KR6i0342_C_2b-mulu-6, level: '2'}
-  - {type: 其他, offset: 4393, content: 諸陰自性相分第三十六, id: KR6i0342_C_2b-mulu-7, level: '2'}
-  - {type: 其他, offset: 4847, content: 離四種涅槃差別分第三十七, id: KR6i0342_C_2b-mulu-8, level: '2'}
-  - {type: 其他, offset: 5477, content: 離妄想自性差別分第三十八, id: KR6i0342_C_2b-mulu-9, level: '2'}
-  - {type: 其他, offset: 6677, content: 自覺一乘相分第三十九, id: KR6i0342_C_2b-mulu-10, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 如幻差別分第三十, id: KR6i0342_C_2b-mulu-1, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 880, content: 離名句形身分第三十一, id: KR6i0342_C_2b-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1197, content: 離相止惑分第三十二, id: KR6i0342_C_2b-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1940, content: 離四果差別分第三十三, id: KR6i0342_C_2b-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3441, content: 二種覺分第三十四, id: KR6i0342_C_2b-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3912, content: 離四大造色分第三十五, id: KR6i0342_C_2b-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4393, content: 諸陰自性相分第三十六, id: KR6i0342_C_2b-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4847, content: 離四種涅槃差別分第三十七, id: KR6i0342_C_2b-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5477, content: 離妄想自性差別分第三十八, id: KR6i0342_C_2b-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6677, content: 自覺一乘相分第三十九, id: KR6i0342_C_2b-mulu-10, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 7409, content: 楞伽經纂卷第二下, id: KR6i0342_C_2b-juan-end, juan_n: 2b, jhead: 楞伽經纂卷第二下}
 metadata:
   title: 楞伽經纂
@@ -27,4 +27,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/C/C097/C097n1821.xml
     old_id: C097n1821
-hash: sha256:59a816733b07de13b70836b6614d0212d820e7dc31335ed2a126a84de88dad7b
+hash: sha256:3771fe839185ac3d0e0d4a7246cc078b1bbe8ecdf7d60dfd04cc18b45b92c60a

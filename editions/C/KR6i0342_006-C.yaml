@@ -8,14 +8,14 @@ body:
   hash: sha256:ae8392526cca5b63016cd34e66c19b05027372c5b49f91628b6b76a9a1c0a63f
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 楞伽經纂卷第四上　　　　阿, id: KR6i0342_C_4a-juan-start, juan_n: 4a, jhead: 楞伽經纂卷第四上　　　　阿}
-  - {type: 其他, offset: 0, content: 一切佛語心品第四, id: KR6i0342_C_4a-mulu-1, level: '1'}
-  - {type: 其他, offset: 8, content: 離一切根量分第五十八, id: KR6i0342_C_4a-mulu-2, level: '2'}
-  - {type: 其他, offset: 1049, content: 不生不滅離言說分第五十九, id: KR6i0342_C_4a-mulu-3, level: '2'}
-  - {type: 其他, offset: 2557, content: 袪外道不生不滅分第六十, id: KR6i0342_C_4a-mulu-4, level: '2'}
-  - {type: 其他, offset: 4260, content: 袪外道七無常見分第六十一, id: KR6i0342_C_4a-mulu-5, level: '2'}
-  - {type: 其他, offset: 6042, content: 超諸地相分第六十二, id: KR6i0342_C_4a-mulu-6, level: '2'}
-  - {type: 其他, offset: 7230, content: 滅諸地而證圓覺分第六十三, id: KR6i0342_C_4a-mulu-7, level: '2'}
-  - {type: 其他, offset: 8133, content: 離常無常分第六十四, id: KR6i0342_C_4a-mulu-8, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 一切佛語心品第四, id: KR6i0342_C_4a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8, content: 離一切根量分第五十八, id: KR6i0342_C_4a-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1049, content: 不生不滅離言說分第五十九, id: KR6i0342_C_4a-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2557, content: 袪外道不生不滅分第六十, id: KR6i0342_C_4a-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4260, content: 袪外道七無常見分第六十一, id: KR6i0342_C_4a-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6042, content: 超諸地相分第六十二, id: KR6i0342_C_4a-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7230, content: 滅諸地而證圓覺分第六十三, id: KR6i0342_C_4a-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8133, content: 離常無常分第六十四, id: KR6i0342_C_4a-mulu-8, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 9033, content: 楞伽經纂卷第四上, id: KR6i0342_C_4a-juan-end, juan_n: 4a, jhead: 楞伽經纂卷第四上}
 metadata:
   title: 楞伽經纂
@@ -25,4 +25,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/C/C097/C097n1821.xml
     old_id: C097n1821
-hash: sha256:4a27f541089faf68886377ab79c1c2f2e1195cb2cada3d4d52a1beb2ca2df460
+hash: sha256:0140a7971195c47eaeb458014e563869197f0c9f212b9a1057773c8931715bf3

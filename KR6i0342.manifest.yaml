@@ -2,12 +2,15 @@ canonical_identifier: bkk:krp/KR6i0342/v1
 canonical_location: https://kanripo.org/bkk/KR6i0342/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 楞伽經纂
   identifiers:
-    alt_id:
-    - C097n1821
+    krp: KR6i0342
+    cbeta: C097n1821
+    cbeta_old_id: C097n1821
+    authorityid: CA0007998
+    json_key: C1821
   source:
     repository: cbeta
     path: /home/chris/src/xml-p5/C/C097/C097n1821.xml
@@ -15,878 +18,363 @@ metadata:
   edition:
     short: bkk
 editions:
-- short: 中華
-  label: 中華
-  source_xml_id: wit.orig
-- short: C
+- {short: 中華, label: 中華, source_xml_id: wit.orig}
 assets:
   parts:
-  - {seq: 0, filename: KR6i0342_000.yaml, hash: 'sha256:58b59d2d86f96a3590f414c5347511aad23bb57a1df42163e22850df1464249d'}
-  - {seq: 1, filename: KR6i0342_001.yaml, hash: 'sha256:4c57a709f496caf5902a3540b8609d6c14ead80c35548f4874462880a9ab6755'}
-  - {seq: 3, filename: KR6i0342_003.yaml, hash: 'sha256:85a5d82eba8fb843f5c0da9174583a10bf2d9dcb3e689098f883f7c2e5a57d6a'}
-  - {seq: 4, filename: KR6i0342_004.yaml, hash: 'sha256:95be2ca4c7e96613399b62187268f7bc3e84c040e2f704441efa9488e818e23e'}
-  - {seq: 3, filename: KR6i0342_003.yaml, hash: 'sha256:85a5d82eba8fb843f5c0da9174583a10bf2d9dcb3e689098f883f7c2e5a57d6a'}
-  - {seq: 6, filename: KR6i0342_006.yaml, hash: 'sha256:0cd61ed3955fe3e68c01e54c1e734cc3ff98428bbd6a22113268b892602b2323'}
-  - {seq: 7, filename: KR6i0342_007.yaml, hash: 'sha256:8c983ec80c50867b127c9b2b91298a09b8c85e8a17c9ba8b5b438476cee7e3d4'}
+  - {seq: 0, filename: KR6i0342_000.yaml, hash: 'sha256:d68de748d78a1849a2bafad44cb5f14ef17cb63cb15dac260b6d0f7050e63d21'}
+  - {seq: 1, filename: KR6i0342_001.yaml, hash: 'sha256:360c8e78e6b19b2fe594fcaebbfd9bc6d7787b9c3635827426f1b47279a70117'}
+  - {seq: 3, filename: KR6i0342_003.yaml, hash: 'sha256:e01696b5277b8b046869e630624928382f12c02b1a984b70286e35837904cf7b'}
+  - {seq: 4, filename: KR6i0342_004.yaml, hash: 'sha256:3771fe839185ac3d0e0d4a7246cc078b1bbe8ecdf7d60dfd04cc18b45b92c60a'}
+  - {seq: 5, filename: KR6i0342_005.yaml, hash: 'sha256:f9dafad91ca8eabb2dc9a240da0073307da7c9f764707fcca9716d59dfdf32bd'}
+  - {seq: 6, filename: KR6i0342_006.yaml, hash: 'sha256:0140a7971195c47eaeb458014e563869197f0c9f212b9a1057773c8931715bf3'}
+  - {seq: 7, filename: KR6i0342_007.yaml, hash: 'sha256:215fcbcbcbee4c5a7c2d33a5e72c17293a0716e52d3fe51107d830fc396da767'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6i0342_000.markers.yaml, hash: 'sha256:c43b6e880cc4987d9a2ff46cc5d3599e8759a8ed82d267e14e735f44bfbdfb47'}
-  - {seq: 1, role: markers, filename: assets/KR6i0342_001.markers.yaml, hash: 'sha256:10d453f896934b7b7173c55f4d09d1218ed483dc47766e655d3c30544cc3e7a9'}
-  - {seq: 3, role: markers, filename: assets/KR6i0342_003.markers.yaml, hash: 'sha256:cb5c31043048bd4ae1f61bc53d561db062902b8f43189e69a6df3d33133f9288'}
-  - {seq: 4, role: markers, filename: assets/KR6i0342_004.markers.yaml, hash: 'sha256:8de3ccfa8022938e66d459be39c09a60903ef54f530eef7082f72c4d684a4159'}
-  - {seq: 6, role: markers, filename: assets/KR6i0342_006.markers.yaml, hash: 'sha256:03aa161afbe89830143154c37ed8209826b8fb1263385eb52452f7a4cfd8cf76'}
-  - {seq: 7, role: markers, filename: assets/KR6i0342_007.markers.yaml, hash: 'sha256:66b0aec12688552e8dd8df67cca34cf594fc9d6f5c0408da3de258becbb01080'}
+  - {seq: 0, role: markers, filename: assets/KR6i0342_000.markers.yaml, hash: 'sha256:dc8de5a7ff87cb3f20488e9fadaad45223be5689e534aabe1e1da0af7d2b4c5f'}
+  - {seq: 1, role: markers, filename: assets/KR6i0342_001.markers.yaml, hash: 'sha256:cf74f64b0f73e712c8eb1cf7c5bc2d3c1cef2d077a247c437ab50fc75708d77f'}
+  - {seq: 3, role: markers, filename: assets/KR6i0342_003.markers.yaml, hash: 'sha256:2ea502a7f3f1ee898872a6de812bc97847ea1c618388d2d0a6550fc292eb9825'}
+  - {seq: 4, role: markers, filename: assets/KR6i0342_004.markers.yaml, hash: 'sha256:489d8f24a02e0e942235d0c28ba3e434925a922b5faba3c89385e366a4f23fe3'}
+  - {seq: 5, role: markers, filename: assets/KR6i0342_005.markers.yaml, hash: 'sha256:431fea1f650d72acbaf5b164fa84e08ac1eca15b3b0e1bed824b57d992d2e20e'}
+  - {seq: 6, role: markers, filename: assets/KR6i0342_006.markers.yaml, hash: 'sha256:cf84112640ec0760006b5260f9caa3ae2a4a369b0fde9743e359a6b93b21e412'}
+  - {seq: 7, role: markers, filename: assets/KR6i0342_007.markers.yaml, hash: 'sha256:155b6257b84e994e66a3b0071021a6cdb2819e4546a0d4c1ea4e0124e2a84d33'}
 table_of_contents:
-- ref:
-    seq: 0
-    marker_id: KR6i0342_C_000-mulu-1
-    span:
-    - front
-    - 0
-    - 0
+- ref: {seq: 0, marker_id: KR6i0342_C_000-mulu-1, span: [front, 0, 0]}
   label: 序
   type: mulu
   level: 1
-- ref:
-    seq: 1
-    marker_id: KR6i0342_C_001-juan-start
-    span:
-    - body
-    - 0
-    - 16917
+- ref: {seq: 1, marker_id: KR6i0342_C_001-juan-start, span: [body, 0, 16917]}
   label: 楞伽經纂卷第一上　　　　阿
   type: juan
   level: 1
-- ref:
-    seq: 1
-    marker_id: KR6i0342_C_001-mulu-1
-    span:
-    - body
-    - 0
-    - 0
+- ref: {seq: 1, marker_id: KR6i0342_C_001-mulu-1, span: [body, 0, 0]}
   label: 一切佛語心品第一
   type: mulu
   level: 1
-- ref:
-    seq: 1
-    marker_id: KR6i0342_C_001-mulu-2
-    span:
-    - body
-    - 2938
-    - 2938
+- ref: {seq: 1, marker_id: KR6i0342_C_001-mulu-2, span: [body, 2938, 2938]}
   label: 指明真相分第一
   type: mulu
-  level: 1
-- ref:
-    seq: 1
-    marker_id: KR6i0342_C_001-mulu-3
-    span:
-    - body
-    - 4227
-    - 4227
+  level: 2
+- ref: {seq: 1, marker_id: KR6i0342_C_001-mulu-3, span: [body, 4227, 4227]}
   label: 了妄明真分第二
   type: mulu
-  level: 1
-- ref:
-    seq: 1
-    marker_id: KR6i0342_C_001-mulu-4
-    span:
-    - body
-    - 5856
-    - 5856
+  level: 2
+- ref: {seq: 1, marker_id: KR6i0342_C_001-mulu-4, span: [body, 5856, 5856]}
   label: 澄識明心分第三
   type: mulu
-  level: 1
-- ref:
-    seq: 1
-    marker_id: KR6i0342_C_001-mulu-5
-    span:
-    - body
-    - 7423
-    - 7423
+  level: 2
+- ref: {seq: 1, marker_id: KR6i0342_C_001-mulu-5, span: [body, 7423, 7423]}
   label: 超乘證幻分第四
   type: mulu
-  level: 1
-- ref:
-    seq: 1
-    marker_id: KR6i0342_C_001-mulu-6
-    span:
-    - body
-    - 7716
-    - 7716
+  level: 2
+- ref: {seq: 1, marker_id: KR6i0342_C_001-mulu-6, span: [body, 7716, 7716]}
   label: 有無俱遣分第五
   type: mulu
-  level: 1
-- ref:
-    seq: 1
-    marker_id: KR6i0342_C_001-mulu-7
-    span:
-    - body
-    - 9047
-    - 9047
+  level: 2
+- ref: {seq: 1, marker_id: KR6i0342_C_001-mulu-7, span: [body, 9047, 9047]}
   label: 漸淨即頓分第六
   type: mulu
-  level: 1
-- ref:
-    seq: 1
-    marker_id: KR6i0342_C_001-mulu-8
-    span:
-    - body
-    - 10123
-    - 10123
+  level: 2
+- ref: {seq: 1, marker_id: KR6i0342_C_001-mulu-8, span: [body, 10123, 10123]}
   label: 離二種聲聞分第七
   type: mulu
-  level: 1
-- ref:
-    seq: 1
-    marker_id: KR6i0342_C_001-mulu-9
-    span:
-    - body
-    - 10653
-    - 10653
+  level: 2
+- ref: {seq: 1, marker_id: KR6i0342_C_001-mulu-9, span: [body, 10653, 10653]}
   label: 常不思議差別分第八
   type: mulu
-  level: 1
-- ref:
-    seq: 1
-    marker_id: KR6i0342_C_001-mulu-10
-    span:
-    - body
-    - 11329
-    - 11329
+  level: 2
+- ref: {seq: 1, marker_id: KR6i0342_C_001-mulu-10, span: [body, 11329, 11329]}
   label: 生死涅槃差別分第九
   type: mulu
-  level: 1
-- ref:
-    seq: 1
-    marker_id: KR6i0342_C_001-mulu-11
-    span:
-    - body
-    - 11537
-    - 11537
+  level: 2
+- ref: {seq: 1, marker_id: KR6i0342_C_001-mulu-11, span: [body, 11537, 11537]}
   label: 一切法不生差別分第十
   type: mulu
-  level: 1
-- ref:
-    seq: 1
-    marker_id: KR6i0342_C_001-mulu-12
-    span:
-    - body
-    - 11825
-    - 11825
+  level: 2
+- ref: {seq: 1, marker_id: KR6i0342_C_001-mulu-12, span: [body, 11825, 11825]}
   label: 五無間種性差別分第十一
   type: mulu
-  level: 1
-- ref:
-    seq: 1
-    marker_id: KR6i0342_C_001-mulu-13
-    span:
-    - body
-    - 12722
-    - 12722
+  level: 2
+- ref: {seq: 1, marker_id: KR6i0342_C_001-mulu-13, span: [body, 12722, 12722]}
   label: 一闡提差別分第十二
   type: mulu
-  level: 1
-- ref:
-    seq: 1
-    marker_id: KR6i0342_C_001-mulu-14
-    span:
-    - body
-    - 13161
-    - 13161
+  level: 2
+- ref: {seq: 1, marker_id: KR6i0342_C_001-mulu-14, span: [body, 13161, 13161]}
   label: 三自性差別分第十三
   type: mulu
-  level: 1
-- ref:
-    seq: 1
-    marker_id: KR6i0342_C_001-mulu-15
-    span:
-    - body
-    - 13552
-    - 13552
+  level: 2
+- ref: {seq: 1, marker_id: KR6i0342_C_001-mulu-15, span: [body, 13552, 13552]}
   label: 觀二無我分第十四
   type: mulu
-  level: 1
-- ref:
-    seq: 1
-    marker_id: KR6i0342_C_001-mulu-16
-    span:
-    - body
-    - 14488
-    - 14488
+  level: 2
+- ref: {seq: 1, marker_id: KR6i0342_C_001-mulu-16, span: [body, 14488, 14488]}
   label: 離建立誹謗分第十五
   type: mulu
-  level: 1
-- ref:
-    seq: 1
-    marker_id: KR6i0342_C_001-mulu-17
-    span:
-    - body
-    - 15123
-    - 15123
+  level: 2
+- ref: {seq: 1, marker_id: KR6i0342_C_001-mulu-17, span: [body, 15123, 15123]}
   label: 隨類普現分第十六
   type: mulu
-  level: 1
-- ref:
-    seq: 1
-    marker_id: KR6i0342_C_001-mulu-18
-    span:
-    - body
-    - 15462
-    - 15462
+  level: 2
+- ref: {seq: 1, marker_id: KR6i0342_C_001-mulu-18, span: [body, 15462, 15462]}
   label: 空離自性分第十七
   type: mulu
-  level: 1
-- ref:
-    seq: 1
-    marker_id: KR6i0342_C_001-mulu-19
-    span:
-    - body
-    - 16757
-    - 16757
+  level: 2
+- ref: {seq: 1, marker_id: KR6i0342_C_001-mulu-19, span: [body, 16757, 16757]}
   label: 離言即義分第十八
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_2a-juan-start
-    span:
-    - body
-    - 0
-    - 8751
+  level: 2
+- ref: {seq: 3, marker_id: KR6i0342_C_2a-juan-start, span: [body, 0, 8751]}
   label: 楞伽經纂卷第二上　　　　阿
   type: juan
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_2a-mulu-1
-    span:
-    - body
-    - 0
-    - 0
+- ref: {seq: 3, marker_id: KR6i0342_C_2a-mulu-1, span: [body, 0, 0]}
   label: 一切佛語心品第二
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_2a-mulu-2
-    span:
-    - body
-    - 8
-    - 8
+- ref: {seq: 3, marker_id: KR6i0342_C_2a-mulu-2, span: [body, 8, 8]}
   label: 無我如來藏分第十九
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_2a-mulu-3
-    span:
-    - body
-    - 718
-    - 718
+  level: 2
+- ref: {seq: 3, marker_id: KR6i0342_C_2a-mulu-3, span: [body, 718, 718]}
   label: 修行大方便分第二十
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_2a-mulu-4
-    span:
-    - body
-    - 1538
-    - 1538
+  level: 2
+- ref: {seq: 3, marker_id: KR6i0342_C_2a-mulu-4, span: [body, 1538, 1538]}
   label: 離緣因俱漸分第二十一
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_2a-mulu-5
-    span:
-    - body
-    - 2282
-    - 2282
+  level: 2
+- ref: {seq: 3, marker_id: KR6i0342_C_2a-mulu-5, span: [body, 2282, 2282]}
   label: 離言說妄想分第二十二
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_2a-mulu-6
-    span:
-    - body
-    - 3125
-    - 3125
+  level: 2
+- ref: {seq: 3, marker_id: KR6i0342_C_2a-mulu-6, span: [body, 3125, 3125]}
   label: 淨離四句分第二十三
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_2a-mulu-7
-    span:
-    - body
-    - 5016
-    - 5016
+  level: 2
+- ref: {seq: 3, marker_id: KR6i0342_C_2a-mulu-7, span: [body, 5016, 5016]}
   label: 禪差別分第二十四
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_2a-mulu-8
-    span:
-    - body
-    - 5466
-    - 5466
+  level: 2
+- ref: {seq: 3, marker_id: KR6i0342_C_2a-mulu-8, span: [body, 5466, 5466]}
   label: 涅槃差別分第二十五
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_2a-mulu-9
-    span:
-    - body
-    - 5813
-    - 5813
+  level: 2
+- ref: {seq: 3, marker_id: KR6i0342_C_2a-mulu-9, span: [body, 5813, 5813]}
   label: 離言事自性分第二十六
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_2a-mulu-10
-    span:
-    - body
-    - 5916
-    - 5916
+  level: 2
+- ref: {seq: 3, marker_id: KR6i0342_C_2a-mulu-10, span: [body, 5916, 5916]}
   label: 如來神力建立分第二十七
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_2a-mulu-11
-    span:
-    - body
-    - 6631
-    - 6631
+  level: 2
+- ref: {seq: 3, marker_id: KR6i0342_C_2a-mulu-11, span: [body, 6631, 6631]}
   label: 因緣言說差別分第二十八
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_2a-mulu-12
-    span:
-    - body
-    - 7262
-    - 7262
+  level: 2
+- ref: {seq: 3, marker_id: KR6i0342_C_2a-mulu-12, span: [body, 7262, 7262]}
   label: 離惑亂見分第二十九
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6i0342_C_2b-juan-start
-    span:
-    - body
-    - 0
-    - 7409
+  level: 2
+- ref: {seq: 4, marker_id: KR6i0342_C_2b-juan-start, span: [body, 0, 7409]}
   label: 楞伽經纂卷第二下　　　　阿
   type: juan
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6i0342_C_2b-mulu-1
-    span:
-    - body
-    - 0
-    - 0
+- ref: {seq: 4, marker_id: KR6i0342_C_2b-mulu-1, span: [body, 0, 0]}
   label: 如幻差別分第三十
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6i0342_C_2b-mulu-2
-    span:
-    - body
-    - 880
-    - 880
+  level: 2
+- ref: {seq: 4, marker_id: KR6i0342_C_2b-mulu-2, span: [body, 880, 880]}
   label: 離名句形身分第三十一
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6i0342_C_2b-mulu-3
-    span:
-    - body
-    - 1197
-    - 1197
+  level: 2
+- ref: {seq: 4, marker_id: KR6i0342_C_2b-mulu-3, span: [body, 1197, 1197]}
   label: 離相止惑分第三十二
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6i0342_C_2b-mulu-4
-    span:
-    - body
-    - 1940
-    - 1940
+  level: 2
+- ref: {seq: 4, marker_id: KR6i0342_C_2b-mulu-4, span: [body, 1940, 1940]}
   label: 離四果差別分第三十三
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6i0342_C_2b-mulu-5
-    span:
-    - body
-    - 3441
-    - 3441
+  level: 2
+- ref: {seq: 4, marker_id: KR6i0342_C_2b-mulu-5, span: [body, 3441, 3441]}
   label: 二種覺分第三十四
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6i0342_C_2b-mulu-6
-    span:
-    - body
-    - 3912
-    - 3912
+  level: 2
+- ref: {seq: 4, marker_id: KR6i0342_C_2b-mulu-6, span: [body, 3912, 3912]}
   label: 離四大造色分第三十五
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6i0342_C_2b-mulu-7
-    span:
-    - body
-    - 4393
-    - 4393
+  level: 2
+- ref: {seq: 4, marker_id: KR6i0342_C_2b-mulu-7, span: [body, 4393, 4393]}
   label: 諸陰自性相分第三十六
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6i0342_C_2b-mulu-8
-    span:
-    - body
-    - 4847
-    - 4847
+  level: 2
+- ref: {seq: 4, marker_id: KR6i0342_C_2b-mulu-8, span: [body, 4847, 4847]}
   label: 離四種涅槃差別分第三十七
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6i0342_C_2b-mulu-9
-    span:
-    - body
-    - 5477
-    - 5477
+  level: 2
+- ref: {seq: 4, marker_id: KR6i0342_C_2b-mulu-9, span: [body, 5477, 5477]}
   label: 離妄想自性差別分第三十八
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6i0342_C_2b-mulu-10
-    span:
-    - body
-    - 6677
-    - 6677
+  level: 2
+- ref: {seq: 4, marker_id: KR6i0342_C_2b-mulu-10, span: [body, 6677, 6677]}
   label: 自覺一乘相分第三十九
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_003-juan-start
-    span:
-    - body
-    - 0
-    - 13133
+  level: 2
+- ref: {seq: 5, marker_id: KR6i0342_C_003-juan-start, span: [body, 0, 13133]}
   label: 楞伽經纂卷第三上　　　　阿
   type: juan
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_003-mulu-1
-    span:
-    - body
-    - 0
-    - 0
+- ref: {seq: 5, marker_id: KR6i0342_C_003-mulu-1, span: [body, 0, 0]}
   label: 一切佛語心品第三
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_003-mulu-2
-    span:
-    - body
-    - 8
-    - 8
+- ref: {seq: 5, marker_id: KR6i0342_C_003-mulu-2, span: [body, 8, 8]}
   label: 意生身分第四十
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_003-mulu-3
-    span:
-    - body
-    - 633
-    - 633
+  level: 2
+- ref: {seq: 5, marker_id: KR6i0342_C_003-mulu-3, span: [body, 633, 633]}
   label: 離五無間分第四十一
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_003-mulu-4
-    span:
-    - body
-    - 1367
-    - 1367
+  level: 2
+- ref: {seq: 5, marker_id: KR6i0342_C_003-mulu-4, span: [body, 1367, 1367]}
   label: 佛知覺分第四十二
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_003-mulu-5
-    span:
-    - body
-    - 1529
-    - 1529
+  level: 2
+- ref: {seq: 5, marker_id: KR6i0342_C_003-mulu-5, span: [body, 1529, 1529]}
   label: 佛等一切分第四十三
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_003-mulu-6
-    span:
-    - body
-    - 1972
-    - 1972
+  level: 2
+- ref: {seq: 5, marker_id: KR6i0342_C_003-mulu-6, span: [body, 1972, 1972]}
   label: 自得本住分第四十四
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_003-mulu-7
-    span:
-    - body
-    - 2454
-    - 2454
+  level: 2
+- ref: {seq: 5, marker_id: KR6i0342_C_003-mulu-7, span: [body, 2454, 2454]}
   label: 離有無有相分第四十五
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_003-mulu-8
-    span:
-    - body
-    - 3285
-    - 3285
+  level: 2
+- ref: {seq: 5, marker_id: KR6i0342_C_003-mulu-8, span: [body, 3285, 3285]}
   label: 宗說俱通相分第四十六
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_003-mulu-9
-    span:
-    - body
-    - 3706
-    - 3706
+  level: 2
+- ref: {seq: 5, marker_id: KR6i0342_C_003-mulu-9, span: [body, 3706, 3706]}
   label: 離不實妄想分第四十七
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_003-mulu-10
-    span:
-    - body
-    - 4647
-    - 4647
+  level: 2
+- ref: {seq: 5, marker_id: KR6i0342_C_003-mulu-10, span: [body, 4647, 4647]}
   label: 離語義妄想分第四十八
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_003-mulu-11
-    span:
-    - body
-    - 5159
-    - 5159
+  level: 2
+- ref: {seq: 5, marker_id: KR6i0342_C_003-mulu-11, span: [body, 5159, 5159]}
   label: 袪別智識相分第四十九
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_003-mulu-12
-    span:
-    - body
-    - 5731
-    - 5731
+  level: 2
+- ref: {seq: 5, marker_id: KR6i0342_C_003-mulu-12, span: [body, 5731, 5731]}
   label: 離外道轉變見分第五十
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_003-mulu-13
-    span:
-    - body
-    - 6096
-    - 6096
+  level: 2
+- ref: {seq: 5, marker_id: KR6i0342_C_003-mulu-13, span: [body, 6096, 6096]}
   label: 解脫相續相分第五十一
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_003-mulu-14
-    span:
-    - body
-    - 6925
-    - 6925
+  level: 2
+- ref: {seq: 5, marker_id: KR6i0342_C_003-mulu-14, span: [body, 6925, 6925]}
   label: 了妄即空分第五十二
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_003-mulu-15
-    span:
-    - body
-    - 8134
-    - 8134
+  level: 2
+- ref: {seq: 5, marker_id: KR6i0342_C_003-mulu-15, span: [body, 8134, 8134]}
   label: 壞諸法不生宗分第五十三
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_003-mulu-16
-    span:
-    - body
-    - 8918
-    - 8918
+  level: 2
+- ref: {seq: 5, marker_id: KR6i0342_C_003-mulu-16, span: [body, 8918, 8918]}
   label: 離智即心分第五十四
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_003-mulu-17
-    span:
-    - body
-    - 9653
-    - 9653
+  level: 2
+- ref: {seq: 5, marker_id: KR6i0342_C_003-mulu-17, span: [body, 9653, 9653]}
   label: 如來說宗俱通相分第五十五
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_003-mulu-18
-    span:
-    - body
-    - 10002
-    - 10002
+  level: 2
+- ref: {seq: 5, marker_id: KR6i0342_C_003-mulu-18, span: [body, 10002, 10002]}
   label: 離世論分第五十六
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0342_C_003-mulu-19
-    span:
-    - body
-    - 11934
-    - 11934
+  level: 2
+- ref: {seq: 5, marker_id: KR6i0342_C_003-mulu-19, span: [body, 11934, 11934]}
   label: 離涅槃想分第五十七
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6i0342_C_4a-juan-start
-    span:
-    - body
-    - 0
-    - 9033
+  level: 2
+- ref: {seq: 6, marker_id: KR6i0342_C_4a-juan-start, span: [body, 0, 9033]}
   label: 楞伽經纂卷第四上　　　　阿
   type: juan
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6i0342_C_4a-mulu-1
-    span:
-    - body
-    - 0
-    - 0
+- ref: {seq: 6, marker_id: KR6i0342_C_4a-mulu-1, span: [body, 0, 0]}
   label: 一切佛語心品第四
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6i0342_C_4a-mulu-2
-    span:
-    - body
-    - 8
-    - 8
+- ref: {seq: 6, marker_id: KR6i0342_C_4a-mulu-2, span: [body, 8, 8]}
   label: 離一切根量分第五十八
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6i0342_C_4a-mulu-3
-    span:
-    - body
-    - 1049
-    - 1049
+  level: 2
+- ref: {seq: 6, marker_id: KR6i0342_C_4a-mulu-3, span: [body, 1049, 1049]}
   label: 不生不滅離言說分第五十九
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6i0342_C_4a-mulu-4
-    span:
-    - body
-    - 2557
-    - 2557
+  level: 2
+- ref: {seq: 6, marker_id: KR6i0342_C_4a-mulu-4, span: [body, 2557, 2557]}
   label: 袪外道不生不滅分第六十
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6i0342_C_4a-mulu-5
-    span:
-    - body
-    - 4260
-    - 4260
+  level: 2
+- ref: {seq: 6, marker_id: KR6i0342_C_4a-mulu-5, span: [body, 4260, 4260]}
   label: 袪外道七無常見分第六十一
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6i0342_C_4a-mulu-6
-    span:
-    - body
-    - 6042
-    - 6042
+  level: 2
+- ref: {seq: 6, marker_id: KR6i0342_C_4a-mulu-6, span: [body, 6042, 6042]}
   label: 超諸地相分第六十二
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6i0342_C_4a-mulu-7
-    span:
-    - body
-    - 7230
-    - 7230
+  level: 2
+- ref: {seq: 6, marker_id: KR6i0342_C_4a-mulu-7, span: [body, 7230, 7230]}
   label: 滅諸地而證圓覺分第六十三
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6i0342_C_4a-mulu-8
-    span:
-    - body
-    - 8133
-    - 8133
+  level: 2
+- ref: {seq: 6, marker_id: KR6i0342_C_4a-mulu-8, span: [body, 8133, 8133]}
   label: 離常無常分第六十四
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6i0342_C_4b-juan-start
-    span:
-    - body
-    - 0
-    - 9438
+  level: 2
+- ref: {seq: 7, marker_id: KR6i0342_C_4b-juan-start, span: [body, 0, 9438]}
   label: 楞伽經纂卷第四下　　　　阿
   type: juan
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6i0342_C_4b-mulu-1
-    span:
-    - body
-    - 0
-    - 0
+- ref: {seq: 7, marker_id: KR6i0342_C_4b-mulu-1, span: [body, 0, 0]}
   label: 滅識即藏分第六十五
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6i0342_C_4b-mulu-2
-    span:
-    - body
-    - 1211
-    - 1211
+  level: 2
+- ref: {seq: 7, marker_id: KR6i0342_C_4b-mulu-2, span: [body, 1211, 1211]}
   label: 五法三自性二無我分別相分第六十六
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6i0342_C_4b-mulu-3
-    span:
-    - body
-    - 2602
-    - 2602
+  level: 2
+- ref: {seq: 7, marker_id: KR6i0342_C_4b-mulu-3, span: [body, 2602, 2602]}
   label: 優曇恒沙譬喻分第六十七
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6i0342_C_4b-mulu-4
-    span:
-    - body
-    - 3960
-    - 3960
+  level: 2
+- ref: {seq: 7, marker_id: KR6i0342_C_4b-mulu-4, span: [body, 3960, 3960]}
   label: 剎那壞相差別分第六十八
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6i0342_C_4b-mulu-5
-    span:
-    - body
-    - 4800
-    - 4800
+  level: 2
+- ref: {seq: 7, marker_id: KR6i0342_C_4b-mulu-5, span: [body, 4800, 4800]}
   label: 三種波羅蜜差別分第六十九
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6i0342_C_4b-mulu-6
-    span:
-    - body
-    - 5613
-    - 5613
+  level: 2
+- ref: {seq: 7, marker_id: KR6i0342_C_4b-mulu-6, span: [body, 5613, 5613]}
   label: 如來說法離諸過差別分第七十
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6i0342_C_4b-mulu-7
-    span:
-    - body
-    - 6683
-    - 6683
+  level: 2
+- ref: {seq: 7, marker_id: KR6i0342_C_4b-mulu-7, span: [body, 6683, 6683]}
   label: 戒飲食分第七十一
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6i0342_C_4b-mulu-8
-    span:
-    - body
-    - 7915
-    - 7915
+  level: 2
+- ref: {seq: 7, marker_id: KR6i0342_C_4b-mulu-8, span: [body, 7915, 7915]}
   label: 後序
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6i0342_C_4b-mulu-9
-    span:
-    - body
-    - 7915
-    - 7915
+- ref: {seq: 7, marker_id: KR6i0342_C_4b-mulu-9, span: [body, 7915, 7915]}
   label: 楊彥國序
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6i0342_C_4b-mulu-10
-    span:
-    - body
-    - 8557
-    - 8557
+  level: 2
+- ref: {seq: 7, marker_id: KR6i0342_C_4b-mulu-10, span: [body, 8557, 8557]}
   label: 沈調序
   type: mulu
-  level: 1
-hash: sha256:4982c12768c14d4466e816ac1b98888e148dd009004ae2849401264435e038ca
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+  level: 2
+hash: sha256:cfe4f191b7e4f5a8dc5b53d89aafe899e52eb635dfe4e0ab36df0221996d7213
